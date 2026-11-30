@@ -19,6 +19,7 @@
     "@strapi/i18n": "^5.51.1",
     "@strapi/plugin-cloud": "5.51.1",
     "@strapi/plugin-users-permissions": "5.51.1",
+    "@strapi/provider-upload-cloudinary": "^5.51.1",
     "@strapi/strapi": "5.51.1",
     "@strapi/upload": "^5.51.1",
     "better-sqlite3": "12.8.0",

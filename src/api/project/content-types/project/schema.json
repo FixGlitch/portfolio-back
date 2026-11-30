@@ -87,7 +87,12 @@
     "image": {
       "type": "media",
       "multiple": false,
-      "allowedTypes": ["images"]
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "demoUrl": {
+      "type": "string"
     }
   }
 }

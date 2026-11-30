@@ -84,7 +84,8 @@ async function syncContentKeys(strapi: any) {
 async function ensureImage(strapi: any, fileName: string | null): Promise<number | null> {
   if (!fileName) return null;
   const name = path.basename(fileName);
-  const srcPath = path.join(process.cwd(), '..', 'portfolio-front', 'public', 'uploads', name);
+  // Screenshots live in seed-assets/ so they are available wherever the backend is deployed.
+  const srcPath = path.join(process.cwd(), 'seed-assets', name);
   if (!fs.existsSync(srcPath)) {
     strapi.log.warn(`[seed] image not found, skipping: ${srcPath}`);
     return null;
@@ -102,7 +103,7 @@ async function ensureImage(strapi: any, fileName: string | null): Promise<number
         filepath: srcPath,
         path: srcPath,
         originalFilename: name,
-        mimetype: 'image/jpeg',
+        mimetype: name.endsWith('.png') ? 'image/png' : 'image/jpeg',
         size: fs.statSync(srcPath).size,
       },
     });
@@ -183,10 +184,7 @@ export default {
       await seedLocales(strapi);
       await seedContent(strapi);
       await syncContentKeys(strapi);
-      // Sample projects use images from the frontend repo, so they are only seeded in development.
-      if (process.env.NODE_ENV === 'development') {
-        await seedProjects(strapi);
-      }
+      await seedProjects(strapi);
     } catch (err) {
       strapi.log.warn(`[seed] skipped: ${(err as Error).message}`);
     }

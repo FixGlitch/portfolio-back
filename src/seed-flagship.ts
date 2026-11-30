@@ -1,6 +1,6 @@
 import type { SeedProject } from './seed-data';
 
-// Flagship projects shown on the portfolio. Seeded in development only when missing;
+// Flagship projects shown on the portfolio. Seeded in every environment when missing;
 // existing entries are never overwritten, so edits made in the admin panel are kept.
 const p = (text: string) => ({ type: 'paragraph', children: [{ type: 'text', text }] });
 const h2 = (text: string) => ({ type: 'heading', level: 2, children: [{ type: 'text', text }] });
@@ -25,7 +25,7 @@ export const flagshipProjectsSeed: Record<string, SeedProject[]> = {
         h2('Stack'),
         ul(['NestJS 11 with TypeORM and PostgreSQL', 'JWT authentication', 'Next.js 16 with Tailwind CSS', 'Vitest: 47 backend tests and 52 frontend tests']),
       ],
-      image: null,
+      image: 'rumbo.png',
     },
     {
       slug: 'fluxo',
@@ -40,7 +40,7 @@ export const flagshipProjectsSeed: Record<string, SeedProject[]> = {
         h2('Stack'),
         ul(['NestJS 11 with TypeORM, PostgreSQL and Socket.IO', 'Next.js with Zustand for client state', 'JWT authentication and data scoped to each workspace']),
       ],
-      image: null,
+      image: 'fluxo.png',
     },
     {
       slug: 'vuelto',
@@ -55,7 +55,7 @@ export const flagshipProjectsSeed: Record<string, SeedProject[]> = {
         h2('Stack'),
         ul(['NestJS 11 backend with TypeORM and PostgreSQL', 'Next.js with Redux Toolkit for the web app', 'Expo and React Native for the mobile app', 'Tesseract.js for receipt OCR']),
       ],
-      image: null,
+      image: 'vuelto.png',
     },
     {
       slug: 'cimbra',
@@ -87,7 +87,7 @@ export const flagshipProjectsSeed: Record<string, SeedProject[]> = {
         h2('Stack'),
         ul(['NestJS 11 con TypeORM y PostgreSQL', 'Autenticación con JWT', 'Next.js 16 con Tailwind CSS', 'Vitest: 47 tests en el back y 52 en el front']),
       ],
-      image: null,
+      image: 'rumbo.png',
     },
     {
       slug: 'fluxo',
@@ -102,7 +102,7 @@ export const flagshipProjectsSeed: Record<string, SeedProject[]> = {
         h2('Stack'),
         ul(['NestJS 11 con TypeORM, PostgreSQL y Socket.IO', 'Next.js con Zustand para el estado del cliente', 'Autenticación con JWT y datos por espacio de trabajo']),
       ],
-      image: null,
+      image: 'fluxo.png',
     },
     {
       slug: 'vuelto',
@@ -117,7 +117,7 @@ export const flagshipProjectsSeed: Record<string, SeedProject[]> = {
         h2('Stack'),
         ul(['Backend con NestJS 11, TypeORM y PostgreSQL', 'Web con Next.js y Redux Toolkit', 'App móvil con Expo y React Native', 'Tesseract.js para el OCR de tickets']),
       ],
-      image: null,
+      image: 'vuelto.png',
     },
     {
       slug: 'cimbra',
