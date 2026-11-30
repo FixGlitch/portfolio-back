@@ -107,6 +107,8 @@ export const contentSeed: Record<'en' | 'es', SeedContent> = {
       back: 'Back',
       interested: 'Interested in working together?',
       getInTouch: 'Get in touch →',
+      viewDemo: 'View live demo',
+      demoNote: 'The demo runs on a free server and may take up to a minute to wake up.',
     },
   },
   es: {
@@ -214,6 +216,8 @@ export const contentSeed: Record<'en' | 'es', SeedContent> = {
       back: 'Volver',
       interested: '¿Interesado en trabajar juntos?',
       getInTouch: 'Ponte en contacto →',
+      viewDemo: 'Ver demo en vivo',
+      demoNote: 'La demo corre en un servidor gratuito y puede tardar hasta un minuto en arrancar.',
     },
   },
 };
